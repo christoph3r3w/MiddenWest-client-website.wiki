@@ -6,7 +6,7 @@ De Hallen bevinden zich midden in Oud-West vlak achter de Kinkerstraat en grenze
 
 De directie van De Hallen wil meer betekenisvol zijn voor de buurt. Hun wens is om een digitaal platform (website) te realiseren vanuit de nieuwe Stichting voor buurtinitiatieven. Er zijn in totaal 200 buurtinitiatieven (data) geïnventariseerd. 
 
-## Design challenge
+## Design Challenge
 
 Ontwerp en ontwikkel een online platform waar buurtinitiatieven uit Oud-West een verzameld en bekeken kunnen worden. Het idee is dat het platform een soort marktplaats-achtige site moeten zijn waar vraag en aanbod bij elkaar komen, met ruimte voor uitbreiding van vraag en aanbod.
 
