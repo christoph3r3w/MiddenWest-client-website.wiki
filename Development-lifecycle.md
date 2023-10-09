@@ -11,7 +11,8 @@ started with the briefing of the client, this led to making a mind map and a deb
 
 
 # bouwen 
-Personal code giude
+
+Personal code guide
 [Code Conventies.odt](https://github.com/christoph3r3w/the-client-website/files/12844045/Code.Conventies.odt)
 
 # integreren 
