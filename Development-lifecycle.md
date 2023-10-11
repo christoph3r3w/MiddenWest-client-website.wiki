@@ -13,8 +13,7 @@ My initial approach to the project
 
 * Then I created a Miro page to organize my inspirations and my tasks. 
   my idea was to create a concept that is easy and fun to use,   
-
-https://miro.com/app/board/uXjVMgqFGYM=/?share_link_id=697158382771
+https://miro.com/app/board/uXjVMgqFGYM=/?share_link_id=697158382771.
 
 ![Screenshot 2023-10-11 093625](https://github.com/christoph3r3w/MiddenWest-client-website/assets/144007933/661b9434-5d33-476a-8cca-cc37faee7f5d)
 
